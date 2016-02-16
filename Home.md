@@ -6,3 +6,5 @@ Welcome to the topological_sorting wiki!
 [Source 2 - University of Angers "Programmation Logique Master 1" Igor Stéphan ](http://www.info.univ-angers.fr/pub/stephan/M1_INFO/PROGRAMMATION_LOGIQUE/TP/tp_graphes.pdf)
 
 [Source 3 - Wikipedia page of Directed graph ](https://en.wikipedia.org/wiki/Directed_graph)
+
+[Source 4 - Example TD InfoPrépa](http://algo-td.infoprepa.epita.fr/algo/exam/files/spe_part2_mai14_correction.pdf)
