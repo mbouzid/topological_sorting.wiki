@@ -7,7 +7,7 @@ Welcome to the topological_sorting wiki!
 
 [ Wikipedia - Directed graph ](https://en.wikipedia.org/wiki/Directed_graph)
 
-[ MIT - "Dijkstra algorithm" - PhD. Thomas Rothvoss](http://math.mit.edu/~rothvoss/18.304.3PM/Presentations/1-Melissa.pdf)
+[ MIT - "Dijkstra algorithm" - PhD. Thomas Rothvoss & Melissa Yan ](http://math.mit.edu/~rothvoss/18.304.3PM/Presentations/1-Melissa.pdf)
 
 ### FR
 
