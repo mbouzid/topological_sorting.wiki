@@ -7,4 +7,6 @@ Welcome to the topological_sorting wiki!
 
 [Source 3 - Wikipedia page of Directed graph ](https://en.wikipedia.org/wiki/Directed_graph)
 
-[Source 4 - Example TD InfoPrépa](http://algo-td.infoprepa.epita.fr/algo/exam/files/spe_part2_mai14_correction.pdf)
+[Source 4 - Example TD "Brownies" InfoPrépa](http://algo-td.infoprepa.epita.fr/algo/exam/files/spe_part2_mai14_correction.pdf)
+
+[Source 5 - Dijkstra algorithm PhD T.Rothvoss](http://math.mit.edu/~rothvoss/18.304.3PM/Presentations/1-Melissa.pdf)
