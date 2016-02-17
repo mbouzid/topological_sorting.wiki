@@ -15,3 +15,5 @@ Welcome to the topological_sorting wiki!
 
 [ InfoPrépa - TD "Brownies"  ](http://algo-td.infoprepa.epita.fr/algo/exam/files/spe_part2_mai14_correction.pdf)
 
+[LABRI - "DUT info TP6" - Adrien Boussicault](http://www.labri.fr/perso/boussica/archives/cours/dut_info/java_oriente_objet/tp6/tp6.html)
+![Graph town](http://www.labri.fr/perso/boussica/archives/cours/dut_info/java_oriente_objet/tp6/carte.png)
